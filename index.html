@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darleny Pereira — A Career Journey | S1P Secret Santa 2026</title>
+  <meta name="description" content="Celebrating Darleny Pereira's inspiring career journey to Tax Compliance Manager at Specialty1 Partners — Secret Santa 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Snowfall & Sparkle Canvas -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Floating Chapter Pill (Desktop) -->
+  <aside class="chapter-pill" id="chapter-pill" aria-label="Current section">
+    <span class="chapter-dot"></span>
+    <span id="chapter-label">The Journey Begins</span>
+  </aside>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top" data-chapter="Welcome">
+    <div class="hero-bg-glow" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-star" aria-hidden="true">&#10022;</span>
+        <span>Specialty1 Partners &middot; Secret Santa 2026</span>
+        <span class="badge-star" aria-hidden="true">&#10022;</span>
+      </div>
+
+      <!-- Custom Festive + Executive SVG Crest -->
+      <div class="hero-crest reveal-up" aria-hidden="true">
+        <svg viewBox="0 0 120 120" class="crest-svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F7E093" />
+              <stop offset="50%" stop-color="#D4AF37" />
+              <stop offset="100%" stop-color="#A67C1E" />
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="54" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="4 4" class="crest-ring-outer" />
+          <circle cx="60" cy="60" r="45" fill="rgba(17, 34, 64, 0.75)" stroke="url(#goldGrad)" stroke-width="1.5" />
+          <!-- Snowflake / Starburst Accent -->
+          <path d="M60 22 L63 57 L98 60 L63 63 L60 98 L57 63 L22 60 L57 57 Z" fill="url(#goldGrad)" opacity="0.22" />
+          <text x="60" y="67" text-anchor="middle" fill="url(#goldGrad)" font-family="'Playfair Display', serif" font-size="28" font-weight="700" letter-spacing="2">DP</text>
+        </svg>
+      </div>
+
+      <h1 class="hero-title reveal-up">Darleny Pereira</h1>
+      <p class="hero-subtitle reveal-up">
+        Tax Compliance Manager at <span class="gold-text">Specialty1 Partners</span>
+        <span class="divider-dot">&bull;</span> M.S.A. in Accounting
+      </p>
+      <p class="hero-tagline reveal-up">
+        From high school honor societies in San Antonio to leading tax compliance for 225+ dental practices nationwide — a holiday tribute to an extraordinary journey.
+      </p>
+
+      <a href="#milestones" class="hero-cta reveal-up">
+        <span>Explore the Journey</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Animated Stats Section -->
+    <section class="stats-section" id="milestones" data-chapter="By the Numbers">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">A Career Built on Excellence</span>
+          <h2 class="section-title">Milestones at a Glance</h2>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card reveal-up">
+            <div class="stat-value"><span class="counter" data-target="17">0</span>+</div>
+            <div class="stat-label">Years of Dedication</div>
+            <div class="stat-sub">2009 &ndash; Present</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-value"><span class="counter" data-target="11">0</span></div>
+            <div class="stat-label">Organizations &amp; Firms</div>
+            <div class="stat-sub">Public, Energy, Tech &amp; Healthcare</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-value"><span class="counter" data-target="225">0</span>+</div>
+            <div class="stat-label">Dental Practices Supported</div>
+            <div class="stat-sub">Specialty1 Partners</div>
+          </div>
+          <div class="stat-card reveal-up">
+            <div class="stat-value"><span class="counter" data-target="2">0</span></div>
+            <div class="stat-label">Accounting Degrees</div>
+            <div class="stat-sub">B.B.A. &amp; M.S.A. &middot; UIW</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Journey Timeline -->
+    <section class="timeline-section" id="journey" data-chapter="The Career Journey">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">2005 &ndash; 2026</span>
+          <h2 class="section-title">The Journey</h2>
+          <p class="section-desc">Every chapter, degree, and leadership milestone along the way.</p>
+        </div>
+
+        <!-- Chapter Filter Pills -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter career chapters">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Chapters</button>
+          <button class="filter-btn" data-filter="foundations" role="tab" aria-selected="false">Foundations &amp; UIW</button>
+          <button class="filter-btn" data-filter="public-tax" role="tab" aria-selected="false">Public &amp; Early Tax</button>
+          <button class="filter-btn" data-filter="corporate" role="tab" aria-selected="false">Enterprise &amp; Energy</button>
+          <button class="filter-btn" data-filter="s1p" role="tab" aria-selected="false">Specialty1 Partners</button>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="timeline" id="timeline">
+          <div class="timeline-line-bg" aria-hidden="true"></div>
+          <div class="timeline-line-fill" id="timeline-fill" aria-hidden="true"></div>
+
+          <!-- 1. Business Careers High School -->
+          <article class="timeline-item" data-category="foundations">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#127891;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2005 &ndash; 2009</span>
+              <h3 class="timeline-company">Business Careers High School</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Accounting &amp; Business/Management</span>
+                </div>
+              </div>
+              <div class="timeline-tags">
+                <span>National Honor Society</span>
+                <span>Academy of Finance</span>
+                <span>BPA</span>
+                <span>AP Scholar</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. UIW Financial Aid Assistant -->
+          <article class="timeline-item" data-category="foundations">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128218;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">Aug 2009 &ndash; Jun 2012 &middot; 2 yrs 11 mos</span>
+              <h3 class="timeline-company">University of the Incarnate Word</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Financial Aid Assistant</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. United Methodist Church -->
+          <article class="timeline-item" data-category="foundations">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128202;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2012 &ndash; Dec 2013</span>
+              <h3 class="timeline-company">United Methodist Church &mdash; Southwest Texas Conference</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Financial Integrity Accountant</span>
+                  <span class="role-meta">May 2012 &ndash; Dec 2013 &middot; 1 yr 8 mos</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Financial Accountant</span>
+                  <span class="role-meta">2012 &ndash; 2013</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. UIW Degrees & Graduate Research Assistant -->
+          <article class="timeline-item" data-category="foundations">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#127942;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2013 &middot; San Antonio, TX</span>
+              <h3 class="timeline-company">University of the Incarnate Word</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Master of Science, Accounting &amp; Related Services (M.S.A.)</span>
+                  <span class="role-meta">2013</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">B.B.A., Accounting</span>
+                  <span class="role-meta">2013 &middot; McNair Scholar &middot; VITA &middot; TRIO</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Graduate Research Assistant / PASS Supervisor</span>
+                  <span class="role-meta">Jan 2013 &ndash; Dec 2013 &middot; 1 yr</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Fisher, Herbst & Kemble P.C. -->
+          <article class="timeline-item" data-category="public-tax">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128196;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">Jan 2014 &ndash; Apr 2014 &middot; 4 mos</span>
+              <h3 class="timeline-company">Fisher, Herbst &amp; Kemble P.C.</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Intern</span>
+                  <span class="role-meta">San Antonio, TX</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Guerrero CPA -->
+          <article class="timeline-item" data-category="public-tax">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128188;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">Apr 2014 &ndash; Apr 2015 &middot; 1 yr 1 mo</span>
+              <h3 class="timeline-company">Guerrero CPA</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Accountant</span>
+                  <span class="role-meta">San Antonio, TX</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Schlumberger -->
+          <article class="timeline-item" data-category="public-tax">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#127758;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2014 &ndash; 2015</span>
+              <h3 class="timeline-company">Schlumberger</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Accountant</span>
+                  <span class="role-meta">Houston Area, TX</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. BDO USA, LLP -->
+          <article class="timeline-item" data-category="public-tax">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#127970;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2015 &ndash; May 2016</span>
+              <h3 class="timeline-company">BDO USA, LLP</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Associate</span>
+                  <span class="role-meta">Sep 2015 &ndash; May 2016 &middot; 9 mos &middot; Greater Houston</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Tax Accountant</span>
+                  <span class="role-meta">2015 &ndash; 2016</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. HP -->
+          <article class="timeline-item" data-category="corporate">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128187;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2017 &ndash; Jan 2019 &middot; 2 yrs 1 mo</span>
+              <h3 class="timeline-company">HP</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Finance Analyst III</span>
+                  <span class="role-meta">Apr 2017 &ndash; Jan 2019 &middot; 1 yr 10 mos &middot; Houston, TX</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Financial Analyst</span>
+                  <span class="role-meta">2017 &ndash; 2019</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Compliance Analyst</span>
+                  <span class="role-meta">2017 &ndash; Apr 2017 &middot; Greater Houston</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Wortham Insurance & Risk Management -->
+          <article class="timeline-item" data-category="corporate">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#128737;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">Feb 2019 &ndash; Jun 2019 &middot; 5 mos</span>
+              <h3 class="timeline-company">Wortham Insurance &amp; Risk Management</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Specialist</span>
+                  <span class="role-meta">Feb 2019 &ndash; Jun 2019 &middot; Greater Houston</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Tax Accountant</span>
+                  <span class="role-meta">2019</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Plains -->
+          <article class="timeline-item" data-category="corporate">
+            <div class="timeline-marker">
+              <span class="marker-icon" aria-hidden="true">&#9889;</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">2019 &ndash; 2023</span>
+              <h3 class="timeline-company">Plains</h3>
+              <div class="timeline-roles">
+                <div class="role-row">
+                  <span class="role-title">Tax Accountant</span>
+                  <span class="role-meta">Hybrid</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Specialty1 Partners (Spotlight) -->
+          <article class="timeline-item timeline-spotlight" data-category="s1p">
+            <div class="timeline-marker marker-gold">
+              <span class="marker-icon" aria-hidden="true">&#11088;</span>
+            </div>
+            <div class="timeline-card card-spotlight">
+              <div class="spotlight-ribbon">Present Chapter &middot; 4 yrs</div>
+              <span class="timeline-date">2023 &ndash; Present &middot; Houston, TX (Hybrid)</span>
+              <h3 class="timeline-company">Specialty1 Partners</h3>
+              <div class="timeline-roles">
+                <div class="role-row role-featured">
+                  <span class="role-title">Tax Compliance Manager</span>
+                  <span class="role-meta">Feb 2026 &ndash; Present &middot; 11 mos</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Senior Tax Analyst</span>
+                  <span class="role-meta">2023 &ndash; Present</span>
+                </div>
+                <div class="role-row">
+                  <span class="role-title">Senior Tax Accountant</span>
+                  <span class="role-meta">Oct 2023 &ndash; Feb 2026 &middot; 2 yrs 5 mos</span>
+                </div>
+              </div>
+              <div class="timeline-tags">
+                <span>Income Tax Compliance</span>
+                <span>Personal Property Tax</span>
+                <span>Sales &amp; Use Tax</span>
+                <span>225+ Dental Practices</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Secret Santa Reveal -->
+    <section class="santa-section" id="secret-santa" data-chapter="Secret Santa Reveal">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">A Holiday Surprise</span>
+          <h2 class="section-title">From Your Secret Santa</h2>
+          <p class="section-desc">Tap the gift box below to unwrap your holiday message.</p>
+        </div>
+
+        <div class="gift-stage reveal-up">
+          <!-- Closed Gift Box -->
+          <button class="gift-box" id="gift-box" aria-label="Unwrap your Secret Santa gift">
+            <div class="gift-lid">
+              <div class="gift-bow">
+                <span class="bow-loop bow-left"></span>
+                <span class="bow-loop bow-right"></span>
+                <span class="bow-knot"></span>
+              </div>
+              <div class="gift-ribbon-h"></div>
+            </div>
+            <div class="gift-body">
+              <div class="gift-ribbon-v"></div>
+              <div class="gift-tag">
+                <span>To: Darleny</span>
+                <small>Tap to Open</small>
+              </div>
+            </div>
+          </button>
+
+          <!-- Revealed Holiday Card -->
+          <div class="santa-card" id="santa-card" hidden>
+            <div class="santa-card-border">
+              <div class="santa-card-inner">
+                <div class="santa-ornament" aria-hidden="true">&#10052; &#10022; &#10052;</div>
+                <h3>Happy Holidays, Darleny!</h3>
+                <p>
+                  Looking back at your journey from high school honor roll and UIW all the way to leading tax compliance at <strong>Specialty1 Partners</strong>, one thing stands out: your dedication, precision, and heart make everyone around you better.
+                </p>
+                <p>
+                  Thank you for everything you bring to the S1P team every single day. Wishing you a joyful holiday season, well-deserved celebration, and an amazing year ahead!
+                </p>
+                <div class="santa-signature">
+                  Warmest wishes,<br />
+                  <span>Your Specialty1 Partners Secret Santa &#127876;</span>
+                </div>
+                <button class="replay-btn" id="replay-confetti" type="button">
+                  Celebrate Again &#10024;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with holiday cheer for <strong>Darleny Pereira</strong> &middot; Specialty1 Partners Secret Santa 2026</p>
+      <a href="#top" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
