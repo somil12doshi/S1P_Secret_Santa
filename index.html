@@ -3,54 +3,100 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Darleny Pereira — A Career Journey | S1P Secret Santa 2026</title>
-  <meta name="description" content="Celebrating Darleny Pereira's inspiring career journey to Tax Compliance Manager at Specialty1 Partners — Secret Santa 2026." />
+  <title>Darleny Pereira — S1P Career Journey | Secret Santa 2026</title>
+  <meta name="description" content="Celebrating Darleny Pereira's career journey to Tax Compliance Manager at Specialty1 Partners — Secret Santa 2026." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Snowfall & Sparkle Canvas -->
+  <!-- Multi-layer Scroll-Reactive Snowfall & Bokeh Canvas -->
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Parallax Ambient Depth Orbs -->
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-orb orb-1" data-parallax="0.12"></div>
+    <div class="ambient-orb orb-2" data-parallax="-0.08"></div>
+    <div class="ambient-orb orb-3" data-parallax="0.16"></div>
+  </div>
 
   <!-- Top Scroll Progress Bar -->
   <div class="scroll-progress-track" aria-hidden="true">
     <div class="scroll-progress-bar" id="scroll-progress"></div>
   </div>
 
-  <!-- Floating Chapter Pill (Desktop) -->
-  <aside class="chapter-pill" id="chapter-pill" aria-label="Current section">
+  <!-- Sticky Frosted-Glass Navbar -->
+  <nav class="navbar" id="navbar" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="s1p-logo-badge" aria-hidden="true">
+          <span class="s1p-mark">S1P</span>
+        </span>
+        <span class="nav-brand-text">
+          <strong>Darleny Pereira</strong>
+          <small>Secret Santa &rsquo;26</small>
+        </span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#milestones" class="nav-link">Milestones</a>
+        <a href="#s1p-impact" class="nav-link">S1P Impact</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#secret-santa" class="nav-link nav-link-highlight">Gift Reveal</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="snow-toggle" id="snow-toggle" type="button" aria-pressed="false" title="Toggle Blizzard Sparkle Mode">
+          <span class="snow-toggle-icon" aria-hidden="true">&#10052;</span>
+          <span class="snow-toggle-label">Cozy Snow</span>
+        </button>
+        <button class="nav-hamburger" id="nav-hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Floating Era & Chapter Pill (Desktop) -->
+  <aside class="chapter-pill" id="chapter-pill" aria-label="Current chapter">
     <span class="chapter-dot"></span>
-    <span id="chapter-label">The Journey Begins</span>
+    <span id="chapter-label">Welcome</span>
+    <span class="chapter-era" id="chapter-era">2026</span>
   </aside>
 
   <!-- Hero Section -->
-  <header class="hero" id="top" data-chapter="Welcome">
-    <div class="hero-bg-glow" aria-hidden="true"></div>
-    <div class="hero-content">
+  <header class="hero" id="top" data-chapter="Welcome" data-era="2005–2026">
+    <div class="hero-content" id="hero-parallax">
       <div class="hero-badge reveal-up">
-        <span class="badge-star" aria-hidden="true">&#10022;</span>
+        <span class="s1p-pill-dot" aria-hidden="true"></span>
         <span>Specialty1 Partners &middot; Secret Santa 2026</span>
-        <span class="badge-star" aria-hidden="true">&#10022;</span>
       </div>
 
-      <!-- Custom Festive + Executive SVG Crest -->
+      <!-- Layered 3D-Depth S1P + Holiday Crest -->
       <div class="hero-crest reveal-up" aria-hidden="true">
-        <svg viewBox="0 0 120 120" class="crest-svg">
-          <defs>
-            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#F7E093" />
-              <stop offset="50%" stop-color="#D4AF37" />
-              <stop offset="100%" stop-color="#A67C1E" />
-            </linearGradient>
-          </defs>
-          <circle cx="60" cy="60" r="54" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="4 4" class="crest-ring-outer" />
-          <circle cx="60" cy="60" r="45" fill="rgba(17, 34, 64, 0.75)" stroke="url(#goldGrad)" stroke-width="1.5" />
-          <!-- Snowflake / Starburst Accent -->
-          <path d="M60 22 L63 57 L98 60 L63 63 L60 98 L57 63 L22 60 L57 57 Z" fill="url(#goldGrad)" opacity="0.22" />
-          <text x="60" y="67" text-anchor="middle" fill="url(#goldGrad)" font-family="'Playfair Display', serif" font-size="28" font-weight="700" letter-spacing="2">DP</text>
-        </svg>
+        <div class="crest-plate">
+          <svg viewBox="0 0 140 140" class="crest-svg">
+            <defs>
+              <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF0B8" />
+                <stop offset="50%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#8A6312" />
+              </linearGradient>
+              <linearGradient id="s1pTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#267365" />
+                <stop offset="100%" stop-color="#0E2A38" />
+              </linearGradient>
+            </defs>
+            <circle cx="70" cy="70" r="64" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="5 5" class="crest-ring-outer" />
+            <circle cx="70" cy="70" r="54" fill="url(#s1pTeal)" stroke="url(#goldGrad)" stroke-width="1.8" />
+            <circle cx="70" cy="70" r="46" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+            <path d="M70 24 L73 67 L116 70 L73 73 L70 116 L67 73 L24 70 L67 67 Z" fill="url(#goldGrad)" opacity="0.2" />
+            <text x="70" y="79" text-anchor="middle" fill="url(#goldGrad)" font-family="'Playfair Display', serif" font-size="32" font-weight="700" letter-spacing="2">DP</text>
+          </svg>
+        </div>
       </div>
 
       <h1 class="hero-title reveal-up">Darleny Pereira</h1>
@@ -59,44 +105,57 @@
         <span class="divider-dot">&bull;</span> M.S.A. in Accounting
       </p>
       <p class="hero-tagline reveal-up">
-        From high school honor societies in San Antonio to leading tax compliance for 225+ dental practices nationwide — a holiday tribute to an extraordinary journey.
+        From high school honor societies in San Antonio to leading tax compliance for 225+ surgical dental practices nationwide — a scroll-reactive holiday tribute to an extraordinary journey.
       </p>
 
-      <a href="#milestones" class="hero-cta reveal-up">
-        <span>Explore the Journey</span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 5v14M19 12l-7 7-7-7"/>
-        </svg>
-      </a>
+      <div class="hero-cta-group reveal-up">
+        <a href="#s1p-impact" class="hero-cta">
+          <span>Begin the Journey</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M19 12l-7 7-7-7"/>
+          </svg>
+        </a>
+        <a href="#secret-santa" class="hero-cta-secondary">
+          <span>Skip to Gift &#127873;</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
     <!-- Animated Stats Section -->
-    <section class="stats-section" id="milestones" data-chapter="By the Numbers">
+    <section class="stats-section" id="milestones" data-chapter="Milestones" data-era="17+ Years">
       <div class="container">
         <div class="section-header reveal-up">
-          <span class="section-eyebrow">A Career Built on Excellence</span>
+          <span class="section-eyebrow">A Career Built on Precision</span>
           <h2 class="section-title">Milestones at a Glance</h2>
         </div>
 
         <div class="stats-grid">
-          <div class="stat-card reveal-up">
+          <div class="stat-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <div class="stat-icon" aria-hidden="true">&#9203;</div>
             <div class="stat-value"><span class="counter" data-target="17">0</span>+</div>
             <div class="stat-label">Years of Dedication</div>
             <div class="stat-sub">2009 &ndash; Present</div>
           </div>
-          <div class="stat-card reveal-up">
+          <div class="stat-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <div class="stat-icon" aria-hidden="true">&#127970;</div>
             <div class="stat-value"><span class="counter" data-target="11">0</span></div>
             <div class="stat-label">Organizations &amp; Firms</div>
             <div class="stat-sub">Public, Energy, Tech &amp; Healthcare</div>
           </div>
-          <div class="stat-card reveal-up">
+          <div class="stat-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <div class="stat-icon" aria-hidden="true">&#129463;</div>
             <div class="stat-value"><span class="counter" data-target="225">0</span>+</div>
             <div class="stat-label">Dental Practices Supported</div>
             <div class="stat-sub">Specialty1 Partners</div>
           </div>
-          <div class="stat-card reveal-up">
+          <div class="stat-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <div class="stat-icon" aria-hidden="true">&#127891;</div>
             <div class="stat-value"><span class="counter" data-target="2">0</span></div>
             <div class="stat-label">Accounting Degrees</div>
             <div class="stat-sub">B.B.A. &amp; M.S.A. &middot; UIW</div>
@@ -105,8 +164,79 @@
       </div>
     </section>
 
+    <!-- Specialty1 Partners (S1P) Impact Showcase -->
+    <section class="s1p-section" id="s1p-impact" data-chapter="S1P Impact" data-era="2023–2026">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">Specialty1 Partners &middot; Better Care, Better Business</span>
+          <h2 class="section-title">Powering the S1P Mission</h2>
+          <p class="section-desc">
+            Behind every thriving surgical dental practice is rock-solid financial &amp; tax compliance.
+          </p>
+        </div>
+
+        <div class="s1p-banner tilt-card reveal-up">
+          <div class="card-shine" aria-hidden="true"></div>
+          <div class="s1p-banner-left">
+            <div class="s1p-emblem-large">
+              <span>S1P</span>
+            </div>
+            <div>
+              <span class="s1p-kicker">Specialty1 Partners &middot; Houston, TX</span>
+              <h3>Tax Compliance Manager</h3>
+              <p>Guiding Income Tax, Personal Property Tax, and Sales &amp; Use Tax compliance so doctors can focus on patient care.</p>
+            </div>
+          </div>
+          <div class="s1p-specialties">
+            <div class="specialty-chip">
+              <span class="chip-dot"></span>
+              <div>
+                <strong>Endo1 Partners</strong>
+                <small>Endodontics</small>
+              </div>
+            </div>
+            <div class="specialty-chip">
+              <span class="chip-dot"></span>
+              <div>
+                <strong>OS1 Partners</strong>
+                <small>Oral Surgery</small>
+              </div>
+            </div>
+            <div class="specialty-chip">
+              <span class="chip-dot"></span>
+              <div>
+                <strong>Perio1 Partners</strong>
+                <small>Periodontics</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="s1p-pillars">
+          <div class="pillar-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <span class="pillar-num">01</span>
+            <h4>Accountable &amp; Precise</h4>
+            <p>Keeping 225+ practices compliant across federal, state, and local tax jurisdictions.</p>
+          </div>
+          <div class="pillar-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <span class="pillar-num">02</span>
+            <h4>Collaborative Leadership</h4>
+            <p>Bridging accounting, accounts payable, and external tax partners seamlessly.</p>
+          </div>
+          <div class="pillar-card tilt-card reveal-up">
+            <div class="card-shine" aria-hidden="true"></div>
+            <span class="pillar-num">03</span>
+            <h4>Integrity First</h4>
+            <p>Resolving complex IRS, state, and county notices with calm, steady expertise.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Career Journey Timeline -->
-    <section class="timeline-section" id="journey" data-chapter="The Career Journey">
+    <section class="timeline-section" id="journey" data-chapter="Career Journey" data-era="2005–2026">
       <div class="container">
         <div class="section-header reveal-up">
           <span class="section-eyebrow">2005 &ndash; 2026</span>
@@ -126,14 +256,17 @@
         <!-- Timeline Container -->
         <div class="timeline" id="timeline">
           <div class="timeline-line-bg" aria-hidden="true"></div>
-          <div class="timeline-line-fill" id="timeline-fill" aria-hidden="true"></div>
+          <div class="timeline-line-fill" id="timeline-fill" aria-hidden="true">
+            <span class="timeline-traveler" aria-hidden="true">&#10022;</span>
+          </div>
 
           <!-- 1. Business Careers High School -->
-          <article class="timeline-item" data-category="foundations">
+          <article class="timeline-item" data-category="foundations" data-era="2005–2009">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#127891;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2005 &ndash; 2009</span>
               <h3 class="timeline-company">Business Careers High School</h3>
               <div class="timeline-roles">
@@ -151,11 +284,12 @@
           </article>
 
           <!-- 2. UIW Financial Aid Assistant -->
-          <article class="timeline-item" data-category="foundations">
+          <article class="timeline-item" data-category="foundations" data-era="2009–2012">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128218;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">Aug 2009 &ndash; Jun 2012 &middot; 2 yrs 11 mos</span>
               <h3 class="timeline-company">University of the Incarnate Word</h3>
               <div class="timeline-roles">
@@ -167,11 +301,12 @@
           </article>
 
           <!-- 3. United Methodist Church -->
-          <article class="timeline-item" data-category="foundations">
+          <article class="timeline-item" data-category="foundations" data-era="2012–2013">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128202;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2012 &ndash; Dec 2013</span>
               <h3 class="timeline-company">United Methodist Church &mdash; Southwest Texas Conference</h3>
               <div class="timeline-roles">
@@ -188,11 +323,12 @@
           </article>
 
           <!-- 4. UIW Degrees & Graduate Research Assistant -->
-          <article class="timeline-item" data-category="foundations">
+          <article class="timeline-item" data-category="foundations" data-era="2013">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#127942;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2013 &middot; San Antonio, TX</span>
               <h3 class="timeline-company">University of the Incarnate Word</h3>
               <div class="timeline-roles">
@@ -213,11 +349,12 @@
           </article>
 
           <!-- 5. Fisher, Herbst & Kemble P.C. -->
-          <article class="timeline-item" data-category="public-tax">
+          <article class="timeline-item" data-category="public-tax" data-era="2014">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128196;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">Jan 2014 &ndash; Apr 2014 &middot; 4 mos</span>
               <h3 class="timeline-company">Fisher, Herbst &amp; Kemble P.C.</h3>
               <div class="timeline-roles">
@@ -230,11 +367,12 @@
           </article>
 
           <!-- 6. Guerrero CPA -->
-          <article class="timeline-item" data-category="public-tax">
+          <article class="timeline-item" data-category="public-tax" data-era="2014–2015">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128188;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">Apr 2014 &ndash; Apr 2015 &middot; 1 yr 1 mo</span>
               <h3 class="timeline-company">Guerrero CPA</h3>
               <div class="timeline-roles">
@@ -247,11 +385,12 @@
           </article>
 
           <!-- 7. Schlumberger -->
-          <article class="timeline-item" data-category="public-tax">
+          <article class="timeline-item" data-category="public-tax" data-era="2014–2015">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#127758;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2014 &ndash; 2015</span>
               <h3 class="timeline-company">Schlumberger</h3>
               <div class="timeline-roles">
@@ -264,11 +403,12 @@
           </article>
 
           <!-- 8. BDO USA, LLP -->
-          <article class="timeline-item" data-category="public-tax">
+          <article class="timeline-item" data-category="public-tax" data-era="2015–2016">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#127970;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2015 &ndash; May 2016</span>
               <h3 class="timeline-company">BDO USA, LLP</h3>
               <div class="timeline-roles">
@@ -285,11 +425,12 @@
           </article>
 
           <!-- 9. HP -->
-          <article class="timeline-item" data-category="corporate">
+          <article class="timeline-item" data-category="corporate" data-era="2017–2019">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128187;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2017 &ndash; Jan 2019 &middot; 2 yrs 1 mo</span>
               <h3 class="timeline-company">HP</h3>
               <div class="timeline-roles">
@@ -310,11 +451,12 @@
           </article>
 
           <!-- 10. Wortham Insurance & Risk Management -->
-          <article class="timeline-item" data-category="corporate">
+          <article class="timeline-item" data-category="corporate" data-era="2019">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#128737;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">Feb 2019 &ndash; Jun 2019 &middot; 5 mos</span>
               <h3 class="timeline-company">Wortham Insurance &amp; Risk Management</h3>
               <div class="timeline-roles">
@@ -331,11 +473,12 @@
           </article>
 
           <!-- 11. Plains -->
-          <article class="timeline-item" data-category="corporate">
+          <article class="timeline-item" data-category="corporate" data-era="2019–2023">
             <div class="timeline-marker">
               <span class="marker-icon" aria-hidden="true">&#9889;</span>
             </div>
-            <div class="timeline-card">
+            <div class="timeline-card tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
               <span class="timeline-date">2019 &ndash; 2023</span>
               <h3 class="timeline-company">Plains</h3>
               <div class="timeline-roles">
@@ -348,12 +491,13 @@
           </article>
 
           <!-- 12. Specialty1 Partners (Spotlight) -->
-          <article class="timeline-item timeline-spotlight" data-category="s1p">
+          <article class="timeline-item timeline-spotlight" data-category="s1p" data-era="2023–Present">
             <div class="timeline-marker marker-gold">
               <span class="marker-icon" aria-hidden="true">&#11088;</span>
             </div>
-            <div class="timeline-card card-spotlight">
-              <div class="spotlight-ribbon">Present Chapter &middot; 4 yrs</div>
+            <div class="timeline-card card-spotlight tilt-card">
+              <div class="card-shine" aria-hidden="true"></div>
+              <div class="spotlight-ribbon">Present Chapter &middot; S1P Home &middot; 4 yrs</div>
               <span class="timeline-date">2023 &ndash; Present &middot; Houston, TX (Hybrid)</span>
               <h3 class="timeline-company">Specialty1 Partners</h3>
               <div class="timeline-roles">
@@ -383,7 +527,7 @@
     </section>
 
     <!-- Interactive Secret Santa Reveal -->
-    <section class="santa-section" id="secret-santa" data-chapter="Secret Santa Reveal">
+    <section class="santa-section" id="secret-santa" data-chapter="Secret Santa" data-era="Holiday 2026">
       <div class="container">
         <div class="section-header reveal-up">
           <span class="section-eyebrow">A Holiday Surprise</span>
@@ -392,6 +536,7 @@
         </div>
 
         <div class="gift-stage reveal-up">
+          <div class="gift-pedestal" aria-hidden="true"></div>
           <!-- Closed Gift Box -->
           <button class="gift-box" id="gift-box" aria-label="Unwrap your Secret Santa gift">
             <div class="gift-lid">
