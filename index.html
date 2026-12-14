@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050d18" />
   <title>Darleny Pereira — Career Journey Tribute | Secret Santa 2026</title>
   <meta name="description" content="A Secret Santa 2026 tribute celebrating Darleny Pereira's inspiring career journey." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -90,11 +91,14 @@
                 <stop offset="100%" stop-color="#0E2A38" />
               </linearGradient>
             </defs>
-            <circle cx="70" cy="70" r="64" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="5 5" class="crest-ring-outer" />
             <circle cx="70" cy="70" r="54" fill="url(#s1pTeal)" stroke="url(#goldGrad)" stroke-width="1.8" />
             <circle cx="70" cy="70" r="46" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
             <path d="M70 24 L73 67 L116 70 L73 73 L70 116 L67 73 L24 70 L67 67 Z" fill="url(#goldGrad)" opacity="0.2" />
             <text x="70" y="79" text-anchor="middle" fill="url(#goldGrad)" font-family="'Playfair Display', serif" font-size="32" font-weight="700" letter-spacing="2">DP</text>
+          </svg>
+          <!-- Separate SVG so the ring rotates without repainting the crest -->
+          <svg viewBox="0 0 140 140" class="crest-ring">
+            <circle cx="70" cy="70" r="64" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-dasharray="5 5" />
           </svg>
         </div>
       </div>
@@ -256,9 +260,8 @@
         <!-- Timeline Container -->
         <div class="timeline" id="timeline">
           <div class="timeline-line-bg" aria-hidden="true"></div>
-          <div class="timeline-line-fill" id="timeline-fill" aria-hidden="true">
-            <span class="timeline-traveler" aria-hidden="true">&#10022;</span>
-          </div>
+          <div class="timeline-line-fill" id="timeline-fill" aria-hidden="true"></div>
+          <span class="timeline-traveler" id="timeline-traveler" aria-hidden="true">&#10022;</span>
 
           <!-- 1. Business Careers High School -->
           <article class="timeline-item" data-category="foundations" data-era="2005–2009">
